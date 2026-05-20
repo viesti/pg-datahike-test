@@ -1,0 +1,5 @@
+.lsp/.cache
+.cpcache
+s3-dump
+.nrepl-port
+.DS_Store

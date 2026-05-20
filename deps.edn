@@ -1,0 +1,15 @@
+;; deps.edn
+{:deps {org.replikativ/datahike     {:mvn/version "LATEST"}
+        org.replikativ/pg-datahike  {:mvn/version "LATEST"}
+        org.replikativ/konserve-s3  {:mvn/version "0.1.28"}
+        org.replikativ/konserve     {:mvn/version "0.9.342"}}
+ :aliases
+ {:dev {:extra-deps {nrepl/nrepl {:mvn/version "1.7.0"}
+                     cider/cider-nrepl {:mvn/version "0.59.0"}}
+        :main-opts  ["-m" "nrepl.cmdline"
+                     "--middleware" "[cider.nrepl/cider-middleware]"
+                     "-i"]
+
+        :jvm-opts ["-XX:-OmitStackTraceInFastThrow"
+                   "-Dclojure.main.report=stderr"
+                   "--enable-native-access=ALL-UNNAMED"]}}}
